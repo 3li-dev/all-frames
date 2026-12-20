@@ -1,173 +1,116 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>All Frames — Photography Magazine &amp; Publishing Platform</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Frames | Find your niche</title>
+  <meta name="description" content="All Frames is a photography magazine and publishing platform for under-represented visual artists.">
+  <link rel="icon" href="images/logo-dark.png" type="image/png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html">
-        <img src="images/logo-dark.png" alt="All Frames logo">
-        <span>All Frames</span>
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="All Frames, home">
+        <img src="images/logo-dark.png" alt="All Frames" width="380" height="275">
       </a>
-      <nav aria-label="Primary">
-        <ul class="nav-links">
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
           <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="#campaigns">Campaign</a></li>
-          <li><a href="#stories">Stories</a></li>
+          <li><a href="#">Campaign</a></li>
+          <li><a href="#">Stories</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
-
   <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">Current Campaign</p>
-          <h1>All Frames</h1>
-          <p class="lead">
-            A photography magazine and publishing platform for under-represented visual artists across Bahrain and the Middle East.
-          </p>
-          <ul class="pill-list" aria-label="Featured campaigns">
-            <li>M. Fw</li>
-            <li>Off-White™</li>
-            <li>Indie Bands Of The Middle East</li>
-            <li>VIS</li>
-          </ul>
-          <div class="btn-group">
-            <a class="btn btn-primary" href="contact.html">Join Now</a>
-            <a class="btn btn-secondary" href="about.html">About the Magazine</a>
-          </div>
-        </div>
-        <div class="hero-media">
-          <img src="images/cover.jpg" alt="Traditional wooden dhow along the Bahrain coastline">
-        </div>
+    <section class="container hero" aria-labelledby="hero-title">
+      <div class="hero__intro">
+        <h1 id="hero-title">All Frames</h1>
+        <p>Find your niche</p>
+      </div>
+      <img class="hero__cover" src="images/cover.jpg" width="1000" height="1290"
+           alt="All Frames magazine cover: a woman drinking from a can, leaning against a weathered wall">
+      <a class="hero__cta link-cta" href="#featured">Read the latest <span aria-hidden="true">&rarr;</span></a>
+    </section>
+
+    <section class="container mission" aria-labelledby="mission-title">
+      <img src="images/mission-salon.jpg" width="1400" height="934"
+           alt="People seated in a mirrored salon, lit in green and blue">
+      <div>
+        <h2 id="mission-title">Our Mission</h2>
+        <p>All Frames is a platform for visual artists, publishing articles, magazines and organizing galleries to give a platform for the under-represented.</p>
       </div>
     </section>
 
-    <section class="section" id="campaigns">
-      <div class="container">
-        <p class="eyebrow">Past Campaigns</p>
-        <h2>Visual Studies &amp; Cultural Documentation</h2>
-        <div class="grid-3">
-          <article class="card">
-            <img src="images/featured-dhow.jpg" alt="The Gulf and The Sea campaign dhow photography">
-            <div class="card-body">
-              <h3>The Gulf &amp; The Sea</h3>
-              <p>A study of Middle Eastern culture and the relationship between the people and the sea.</p>
-              <a class="btn btn-secondary" href="about.html#gulf-sea">Read Campaign</a>
-            </div>
-          </article>
-          <article class="card">
-            <img src="images/campaign-band.jpg" alt="The Underground DJ console and analog film frame">
-            <div class="card-body">
-              <h3>The Underground</h3>
-              <p>Exploring the underground music scene, DJs, and collectives shaping Bahrain.</p>
-              <a class="btn btn-secondary" href="about.html#underground">Read Campaign</a>
-            </div>
-          </article>
-          <article class="card">
-            <img src="images/featured-car.jpg" alt="E/D/I/T street fashion editorial">
-            <div class="card-body">
-              <h3>E/D/I/T</h3>
-              <p>Documenting the fashion scene, street style, and independent creatives in the Middle East.</p>
-              <a class="btn btn-secondary" href="about.html#edit">Read Campaign</a>
-            </div>
-          </article>
-        </div>
+    <section class="container featured" id="featured" aria-labelledby="featured-title">
+      <div class="section-head">
+        <h2 id="featured-title">Featured</h2>
+        <a class="link-cta" href="#">View Archive <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="featured__grid">
+        <img src="images/featured-car.jpg" width="640" height="426" alt="A man with curly hair at the wheel of a car">
+        <img src="images/featured-boat.jpg" width="1000" height="668" alt="A small boat moored on dark water, in black and white">
+        <img src="images/featured-dhow.jpg" width="1000" height="667" alt="A wooden dhow resting on the shore under a dusk sky">
       </div>
     </section>
 
-    <section class="section">
-      <div class="container feature-band">
-        <img src="images/mission-salon.jpg" alt="Mission To The Moon indie band feature">
-        <div>
-          <p class="eyebrow">Regional Spotlight</p>
-          <h2>Indie Bands of Bahrain</h2>
-          <p class="lead">
-            Featuring Mission To The Moon—Nour Boujacli, Ayesha Tyabji, and Mohamed Abdulla (Mojay)—and the wider alternative scene.
-          </p>
-          <div class="btn-group">
-            <a class="btn btn-primary" href="about.html#indie-bands">Explore Feature</a>
-            <a class="btn btn-secondary" href="contact.html">Pitch a Story</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="stories">
-      <div class="container">
-        <p class="eyebrow">Stories, beyond the frames</p>
-        <h2>People, Places &amp; Perspectives</h2>
-        <div class="grid-2">
-          <article class="card">
-            <img src="images/featured-boat.jpg" alt="Between Frames and Frequencies portrait by the sea">
-            <div class="card-body">
-              <h3>Between Frames and Frequencies</h3>
-              <p>The story behind a musician, photographer, and model navigating creative worlds in Bahrain.</p>
-              <a class="btn btn-secondary" href="about.html#frequencies">Read Story</a>
-            </div>
-          </article>
-          <article class="card">
-            <img src="images/featured-car.jpg" alt="The Racing Scene night photography in Bahrain">
-            <div class="card-body">
-              <h3>The Racing Scene</h3>
-              <p>Exploring car culture, late-night drives, and analog film textures in Bahrain.</p>
-              <a class="btn btn-secondary" href="about.html#racing">Read Story</a>
-            </div>
-          </article>
+    <section class="container campaign" aria-labelledby="campaign-title">
+      <h2 id="campaign-title">Current Campaign</h2>
+      <div class="campaign__body">
+        <img src="images/campaign-band.jpg" width="1400" height="890"
+             alt="Three young musicians posing close together against a dark background">
+        <div class="campaign__text">
+          <h3>Indie Bands Of<br>The Middle East</h3>
+          <p>The Underground music scene of the middle east. Starting off with &lsquo;Mission To The Moon&rsquo; from Bahrain.</p>
+          <a class="link-cta" href="#">Read more <span aria-hidden="true">&nearr;</span></a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <img src="images/logo-light.png" alt="All Frames light logo">
-          <p>A photography magazine and publishing platform for under-represented visual artists.</p>
-        </div>
-        <div class="footer-col">
-          <h3>Quick Links</h3>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="index.html#campaigns">Campaigns</a></li>
-            <li><a href="index.html#stories">Stories</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h3>Socials</h3>
-          <ul>
-            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-            <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
-            <li><a href="mailto:editorial@allframes.example">Email</a></li>
-            <li><a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer">Tik Tok</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h3>Latest</h3>
-          <ul>
-            <li><a href="about.html#gulf-sea">Publications</a></li>
-            <li><a href="about.html#frequencies">Features</a></li>
-            <li><a href="index.html#stories">Stories</a></li>
-            <li><a href="about.html#indie-bands">Articles</a></li>
-          </ul>
-        </div>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h2>All<br>Frames</h2>
+        <p>A Photography magazine and a publishing platform for under-represented visual artists</p>
       </div>
-      <div class="footer-bottom">
-        <span>Copyright &copy; 2026 All Frames</span>
-        <a href="contact.html">Submit Work</a>
+
+      <nav class="footer-col" aria-label="Quick links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#">Campaigns</a></li>
+          <li><a href="#">Stories</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col footer-col--wide">
+        <h3>Socials</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://twitter.com/" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+          <li><a href="mailto:hello@example.com">Email</a></li>
+          <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col--wide">
+        <h3>Latest</h3>
+        <ul>
+          <li><a href="#">Publications</a></li>
+          <li><a href="#">Stories</a></li>
+          <li><a href="#">Articles</a></li>
+          <li><a href="#">Features</a></li>
+        </ul>
       </div>
     </div>
+
+    <p class="copyright">Copyright &copy; 2026 All Frames</p>
   </footer>
 </body>
 </html>
